@@ -95,14 +95,18 @@ const translations = {
             ru: "Пирожки с мясом",
             en: "Pirogi with Meat"
         },
-        "Салатные листья с бальзамиком": {  
-            ru: "Салатные листья с бальзамиком",
-            en: "Salad Leaves with Balsamic Dressing"
-        }, 
         "Салат из капусты с морковью": {  
             ru: "Салат из капусты с морковью",
             en: "Cabbage and Carrot Salad"
         },
+        "Салат со свеклой и фетой": {  
+            ru: "Салат со свеклой и фетой",
+            en: "Beetroot and Feta Salad"
+        },
+        "Салатные листья с бальзамиком": {  
+            ru: "Салатные листья с бальзамиком",
+            en: "Salad Leaves with Balsamic Dressing"
+        }, 
         "Чесночные сухарики": {  
             ru: "Чесночные сухарики",
             en: "Garlic Croutons"
@@ -1228,6 +1232,52 @@ const translations = {
 
                 ],
                 note: "You can add a little sugar if the cabbage tastes bitter."
+             }
+        },
+        "snaks_feta_beet_salad":  {
+            ru: {
+                title: "Салат со свеклой и фетой",
+                meta:  {
+                    time: "10 мин",
+                    servings: "3-4 порции"
+                  },
+                ingredients: [
+                "250 г вареной свеклы (охлажденной)", 
+"100 г феты", 
+"100 г рукколы (или другого салатного листа по вкусу)", 
+"Бальзамический соус, соль, перец - по вкусу", 
+
+                ],
+                instructions: [
+                "Нарежьте кубиками свеклу и фету.", 
+"Рукколу промойте и обсушите (", 
+"Соедините свеклу, фету и рукколу в салатнике, аккуратно перемешайте.", 
+"Приправьте солью и перцем по вкусу, полейте бальзамическим соусом и подавайте.", 
+
+                ],
+                note: ""
+             },
+            en: {
+                title: "Beetroot and Feta Salad",
+                meta:  {
+                    time: "10 minutes",
+                    servings: "Serves 3-4"
+                  },
+                ingredients: [
+                "250 g cooked beetroot (chilled)", 
+"100 g feta cheese", 
+"100 g arugula (or other salad leaves, to taste)", 
+"Balsamic dressing, salt and pepper, to taste", 
+
+                ],
+                instructions: [
+                "Dice the beetroot and the feta cheese.", 
+"Wash and dry the arugula.", 
+"Combine the beetroot, feta and arugula in a salad bowl and mix.", 
+"Season with salt and pepper to taste, drizzle with balsamic dressing and serve.", 
+
+                ],
+                note: ""
              }
         },
         "snaks_garlic_croutons":  {

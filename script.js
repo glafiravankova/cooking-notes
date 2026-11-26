@@ -308,6 +308,8 @@ document.addEventListener('DOMContentLoaded', function() {
             recipeKey = 'breakfast_soft_waffles';
         } else if (path.includes('breakfast_waffles_ham_cheese')) {
             recipeKey = 'breakfast_waffles_ham_cheese';
+        } else if (path.includes('snaks_feta_beet_salad')) {
+            recipeKey = 'snaks_feta_beet_salad';
         }
             
         
