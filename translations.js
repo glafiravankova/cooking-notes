@@ -441,7 +441,7 @@ const translations = {
                 title: "Ham&Cheese Waffles",
                 meta:  {
                     time: "40 minutes",
-                    servings: "7 Waffles"
+                    servings: "6 Waffles"
                   },
                 ingredients: [
                 "1 egg", 
@@ -471,56 +471,58 @@ const translations = {
             ru: {
                 title: "Мягкие вафли",
                 meta:  {
-                    time: "40 мин",
-                    servings: "4 вафли"
+                    time: "50 мин",
+                    servings: "8 вафель"
                   },
                 ingredients: [
-                "1 яйцо", 
-"30 г сахара", 
-"50 г сливочного масла (растопленного)", 
-"100 мл молока", 
-"110 г муки", 
-"2 г разрыхлителя", 
-"Соль - щепотка", 
+                "2 яйца", 
+"250 мл молока", 
+"100 г сливочного масла (растопленного)", 
+"250 г муки", 
+"1 ч.л. разрыхлителя", 
 "Ванилин - по вкусу", 
+"Щепотка соли", 
 
                 ],
                 instructions: [
-                "Смешайте яйцо с сахаром, солью и ванилином.", 
-"Добавьте молоко и остывшее растопленное сливочное масло, перемешайте.", 
-"Всыпьте муку с разрыхлителем и перемешайте до однородности. Оставьте тесто на 10 минут.", 
-"Разогрейте вафельницу. Выложите тесто, не заполняя форму до краев.", 
-"Выпекайте ~4 минуты, до золотистого цвета и готовности (время зависит от вашей вафельницы).", 
+                "Чуть нагрейте молоко и растопите сливочное масло. Эти ингредиенты должны быть теплые, не горячие.", 
+"В миске взбейте яйца с сахаром и ванилином.", 
+"В отдельной миске просейте муку с разрыхлителем и добавьте соль.", 
+"В миску с яичной смесью добавьте половину молока и взбейте до однородности.", 
+"Затем всыпьте сухие ингредиенты и перемешайте, чтобы не было комочков.", 
+"Постепенно добавляйте молоко в тесто - оно должно быть как густая сметана, стекать с венчика медленно.", 
+"Дайте тесту отдохнуть 10-15 минут. Затем выпекайте вафли ~4 минуты, до золотистого цвета и готовности (время зависит от вашей вафельницы). ", 
 
                 ],
-                note: "Чтобы вафли оставались мягкими, складывайте их стопкой под крышкой."
+                note: ""
              },
             en: {
-                title: "Soft Waffles",
+                title: "Soft waffles",
                 meta:  {
-                    time: "40 minutes",
-                    servings: "4 waffles"
+                    time: "50 minutes",
+                    servings: "8 Waffles"
                   },
                 ingredients: [
-                "1 egg", 
-"30 g sugar", 
-"50 g butter, melted", 
-"100 ml milk", 
-"110 g all-purpose flour", 
-"2 g baking powder", 
+                "2 eggs", 
+"250 ml milk", 
+"100 g butter (melted)", 
+"250 g flour", 
+"1 tsp baking powder", 
+"Vanilla to taste", 
 "A pinch of salt", 
-"Vanilla, to taste", 
 
                 ],
                 instructions: [
-                "Whisk the egg with the sugar, salt, and vanilla.", 
-"Add the milk and cooled melted butter, then mix well.", 
-"Add the flour and baking powder and mix until smooth. Let the batter rest for 10 minutes.", 
-"Preheat the waffle maker. Pour in the batter, leaving a little room around the edges.", 
-"Cook for about 4 minutes, until the waffles are golden brown and cooked through. Cooking time may vary depending on your waffle maker.", 
+                "Gently warm the milk and melt the butter. These ingredients should be warm, not hot.", 
+"In a bowl, whisk the eggs with the sugar and vanilla.", 
+"In a separate bowl, sift the flour with the baking powder and add the salt.", 
+"Add half of the milk to the egg mixture and whisk until smooth.", 
+"Then add the dry ingredients and mix until there are no lumps.", 
+"Gradually add the remaining milk to the batter - it should be the consistency of thick sour cream, running slowly off the whisk.", 
+"Let the batter rest for 10-15 minutes. Then bake the waffles for ~4 minutes, until golden and cooked through (time depends on your waffle maker).", 
 
                 ],
-                note: "To keep the waffles soft, stack them and cover with a lid."
+                note: ""
              }
         },
         "breakfast_oat_porridge": {
