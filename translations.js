@@ -476,6 +476,7 @@ const translations = {
                   },
                 ingredients: [
                 "2 яйца", 
+                "50 г сахара", 
 "250 мл молока", 
 "100 г сливочного масла (растопленного)", 
 "250 г муки", 
@@ -504,6 +505,7 @@ const translations = {
                   },
                 ingredients: [
                 "2 eggs", 
+                "50 g sugar",
 "250 ml milk", 
 "100 g butter (melted)", 
 "250 g flour", 
