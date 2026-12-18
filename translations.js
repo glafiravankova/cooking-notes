@@ -3629,11 +3629,9 @@ const translations = {
 
                 ],
                 instructions: [
-                "Нарежьте красный лук полукольцами, переложите в тарелочку, залейте уксусом и водой в равных пропорциях и уберите в холодильник.", 
-"Нарежьте кубиками свеклу и фету. Рукколу промойте и обсушите.", 
+                
 "Для соуса смешайте оливковое масло, бальзамический соус, мед, зернистую горчицу, сок лимона и выдавите чеснок. Перемешайте до образования однородной эмульсии. Добавьте соль и перец по вкусу.", 
-"Соедините лук, свеклу, фету и рукколу в салатнике, аккуратно перемешайте.", 
-"Вмешайте соус и подавайте.", 
+ 
 
                 ],
                 note: "Подходит для салата на 2-4 человека."
@@ -3655,11 +3653,9 @@ const translations = {
 
                 ],
                 instructions: [
-                "Thinly slice the red onion into half-moons. Place in a small bowl, cover with equal parts vinegar and water, and refrigerate.", 
-"Dice the beetroot and feta. Rinse and pat the arugula dry.", 
+                
 "To make the dressing, combine the olive oil, balsamic glaze, honey, wholegrain mustard, lemon juice, and crushed garlic. Whisk until smooth and emulsified. Season with salt and black pepper to taste.", 
-"Combine the onion, beetroot, feta, and arugula in a salad bowl. Toss gently.", 
-"Add the dressing, toss lightly, and serve.", 
+
 
                 ],
                 note: "This dressing is enough for a salad serving 2–4 people."
