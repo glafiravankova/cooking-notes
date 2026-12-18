@@ -310,6 +310,10 @@ document.addEventListener('DOMContentLoaded', function() {
             recipeKey = 'breakfast_waffles_ham_cheese';
         } else if (path.includes('snaks_feta_beet_salad')) {
             recipeKey = 'snaks_feta_beet_salad';
+        } else if (path.includes('sauce_vinaigrette_dressing')) {
+            recipeKey = 'sauce_vinaigrette_dressing';
+        } else if (path.includes('sauce_yogurt_dressing')) {
+            recipeKey = 'sauce_yogurt_dressing';
         }
             
         

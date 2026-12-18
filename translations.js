@@ -248,9 +248,13 @@ const translations = {
             en: "Napoleon Cake"
         },
         // Кремы/соусы
-        "Соус Болонезе": {  
-            ru: "Соус Болонезе",
-            en: "Sauce Bolognese"
+        "Винегретная заправка": {  
+            ru: "Винегретная заправка",
+            en: "Vinaigrette Dressing"
+        },
+        "Йогуртовая заправка": {  
+            ru: "Йогуртовая заправка",
+            en: "Jogurt Dressing"
         },
         "Заварной крем": {  
             ru: "Заварной крем",
@@ -259,6 +263,10 @@ const translations = {
         "Малиновый курд": {  
             ru: "Малиновый курд",
             en: "Raspberry Curd"
+        },
+        "Соус Болонезе": {  
+            ru: "Соус Болонезе",
+            en: "Sauce Bolognese"
         },
     },
     
@@ -3498,64 +3506,98 @@ const translations = {
                 note: "If you find it frustrating that puff pastry scatters crumbs all over the kitchen when sliced, try the <a href='dessert_napoleon_individual.html' class='elegant-link keep-link'>Napoleon in a cup</a> variation."
              }
         },
-        "sauce_bolognese":  {
+        "sauce_vinaigrette_dressing":  {
             ru: {
-                title: "Соус Болонезе",
+                title: "Винегретная заправка",
                 meta:  {
-                    time: "110 мин",
-                    servings: "1,1 - 1,3 кг"
+                    time: "5 мин",
+                    servings: "50 - 55 г"
                   },
                 ingredients: [
-                "800 г фарша", 
-                "500 г пассата или томаты в собственном соку", 
-                "200 мл красного сухого вина", 
-                "1 средняя луковица", 
-                "1 средняя морковь", 
-                "1 ч.л. сушеного базилика", 
-                "1 лавровый лист", 
-                "Соль, перец, сахар", 
+                "4 ч.л. оливкового масла", 
+"3 ч.л. бальзамического соуса", 
+"1 ч.л. меда", 
+"1 ч.л. зернистой горчицы", 
+"1 ч.л. лимоного сока", 
+"1 зубчик чеснока", 
+"Соль, перец - по вкусу", 
 
                 ],
                 instructions: [
-                "Мелко нарежьте лук. Морковь натрите на мелкой терке или тоже очень мелко нарежьте ножом. Чем мельче кусочки, тем больше они растворятся в соусе, сделав его гуще и однороднее.", 
-                "В глубокой сковороде, сотейнике или кастрюле с толстым дном разогрейте немного растительного масла (или оливкового). Выложите лук и морковь. Жарьте на среднем огне 5–7 минут, пока лук не станет прозрачным и мягким.", 
-                "Добавьте фарш к овощам. Разбивайте его лопаткой, чтобы не было больших комков. Жарьте, помешивая, пока фарш не перестанет быть красным и не начнет слегка румяниться.", 
-                "Увеличьте огонь до максимума и влейте красное вино. Перемешайте. Дайте алкоголю выпариться в течение 2-3 минут.", 
-                "Добавьте пассату или томаты в собственном соку, щепотку сахара, сушеный базилик и лавровый лист. Доведите соус до кипения, убавьте огонь до самого минимума (чтобы едва булькало) и оставьте тушиться на 1-1,5 ч.", 
-                "Периодически помешивайте, чтобы соус не пригорел. Если жидкость выкипит слишком сильно, а соус еще не готов, можно подлить немного кипятка.", 
-                "За 10 минут до готовности посолите и поперчите по вкусу и выньте лавровый лист.", 
+                "Нарежьте красный лук полукольцами, переложите в тарелочку, залейте уксусом и водой в равных пропорциях и уберите в холодильник.", 
+"Нарежьте кубиками свеклу и фету. Рукколу промойте и обсушите.", 
+"Для соуса смешайте оливковое масло, бальзамический соус, мед, зернистую горчицу, сок лимона и выдавите чеснок. Перемешайте до образования однородной эмульсии. Добавьте соль и перец по вкусу.", 
+"Соедините лук, свеклу, фету и рукколу в салатнике, аккуратно перемешайте.", 
+"Вмешайте соус и подавайте.", 
 
                 ],
-                note: "Отличная основа для <a href='main_dish_lasagna.html' class='elegant-link keep-link'>лазаньи</a>, пастицио или пасты."
+                note: "Подходит для салата на 2-4 человека."
              },
             en: {
-                title: "Sauce Bolognese",
+                title: "Vinaigrette Dressing",
                 meta:  {
-                    time: "110 minutes",
-                    servings: "1.1 - 1.3 kg"
+                    time: "5 minutes",
+                    servings: "50 - 55 gr"
                   },
                 ingredients: [
-                "800 g ground meat", 
-                "500 g passata or canned tomatoes in their own juice", 
-                "200 ml dry red wine", 
-                "1 medium onion", 
-                "1 medium carrot", 
-                "1 tsp dried basil", 
-                "1 bay leaf", 
-                "Salt, black pepper, sugar", 
+                "4 tsp olive oil", 
+"3 tsp balsamic glaze", 
+"1 tsp honey", 
+"1 tsp wholegrain mustard", 
+"1 tsp lemon juice", 
+"1 garlic clove", 
+"Salt and black pepper, to taste", 
 
                 ],
                 instructions: [
-                "Finely chop the onion. Grate the carrot on a fine grater or chop it very finely with a knife. The smaller the pieces, the more they will dissolve into the sauce, making it thicker and smoother.", 
-                "In a deep frying pan, sauté pan, or heavy-bottomed pot, heat a little vegetable or olive oil. Add the onion and carrot and cook over medium heat for 5–7 minutes until the onion becomes soft and translucent.", 
-                "Add the ground meat to the vegetables. Break it up with a spatula so there are no large lumps. Cook, stirring, until the meat is no longer red and begins to brown slightly.", 
-                "Increase the heat to high and pour in the red wine. Stir and allow the alcohol to evaporate for 2–3 minutes.", 
-                "Add the passata or tomatoes in their own juice, pinch of sugar, the dried basil, and the bay leaf. Bring the sauce to a boil, then reduce the heat to the lowest setting (so it barely simmers) and let it cook for 1–1.5 hours.", 
-                "Stir occasionally to prevent the sauce from sticking. If too much liquid evaporates before the sauce is ready, add a little boiling water.", 
-                "About 10 minutes before the sauce is done, season with salt and black pepper to taste and remove the bay leaf.", 
+                "Thinly slice the red onion into half-moons. Place in a small bowl, cover with equal parts vinegar and water, and refrigerate.", 
+"Dice the beetroot and feta. Rinse and pat the arugula dry.", 
+"To make the dressing, combine the olive oil, balsamic glaze, honey, wholegrain mustard, lemon juice, and crushed garlic. Whisk until smooth and emulsified. Season with salt and black pepper to taste.", 
+"Combine the onion, beetroot, feta, and arugula in a salad bowl. Toss gently.", 
+"Add the dressing, toss lightly, and serve.", 
 
                 ],
-                note: "An excellent base for <a href='main_dish_lasagna.html' class='elegant-link keep-link'>lasagna</a>, pastitsio, or pasta."
+                note: "This dressing is enough for a salad serving 2–4 people."
+             }
+        },
+        "sauce_yogurt_dressing":  {
+            ru: {
+                title: "Йогуртовая заправка",
+                meta:  {
+                    time: "5 мин",
+                    servings: "110 - 115 г"
+                  },
+                ingredients: [
+                "100 г греческого йогурта", 
+"1 зубчик чеснока", 
+"1 пучок укропа", 
+"Соль, сахар - по вкусу", 
+
+                ],
+                instructions: [
+                "Измельчите укроп, натрите чеснок, добавьте йогурт, соль и сахар по вкусу, перемешайте.", 
+
+                ],
+                note: "Подходит не только для крупнолистового салата, но и в качестве дипа для марковки, болгарского перца или огурца."
+             },
+            en: {
+                title: "Jogurt Dressing",
+                meta:  {
+                    time: "5 minutes",
+                    servings: "110 - 115 gr"
+                  },
+                ingredients: [
+                "100 g Greek yogurt", 
+"1 garlic clove", 
+"1 bunch of fresh dill", 
+"Salt and sugar, to taste", 
+
+                ],
+                instructions: [
+                "Finely chop the dill and grate the garlic. Add the Greek yogurt, season with salt and sugar to taste, and mix well.", 
+
+                ],
+                note: "This sauce is great not only with leafy salads but also as a dip for carrot sticks, bell peppers, or cucumber."
              }
         },
         "sauce_custard":  {
@@ -3668,6 +3710,66 @@ const translations = {
 
                 ],
                 note: "A wonderful filling for <a href='dessert_cupcake_creamchease_straberry_jam.html' class='elegant-link keep-link'>cupcakes</a> or as an addition to <a href='breakfast_oat_porridge.html' class='elegant-link keep-link'>oatmeal</a>."
+             }
+        },
+        "sauce_bolognese":  {
+            ru: {
+                title: "Соус Болонезе",
+                meta:  {
+                    time: "110 мин",
+                    servings: "1,1 - 1,3 кг"
+                  },
+                ingredients: [
+                "800 г фарша", 
+                "500 г пассата или томаты в собственном соку", 
+                "200 мл красного сухого вина", 
+                "1 средняя луковица", 
+                "1 средняя морковь", 
+                "1 ч.л. сушеного базилика", 
+                "1 лавровый лист", 
+                "Соль, перец, сахар", 
+
+                ],
+                instructions: [
+                "Мелко нарежьте лук. Морковь натрите на мелкой терке или тоже очень мелко нарежьте ножом. Чем мельче кусочки, тем больше они растворятся в соусе, сделав его гуще и однороднее.", 
+                "В глубокой сковороде, сотейнике или кастрюле с толстым дном разогрейте немного растительного масла (или оливкового). Выложите лук и морковь. Жарьте на среднем огне 5–7 минут, пока лук не станет прозрачным и мягким.", 
+                "Добавьте фарш к овощам. Разбивайте его лопаткой, чтобы не было больших комков. Жарьте, помешивая, пока фарш не перестанет быть красным и не начнет слегка румяниться.", 
+                "Увеличьте огонь до максимума и влейте красное вино. Перемешайте. Дайте алкоголю выпариться в течение 2-3 минут.", 
+                "Добавьте пассату или томаты в собственном соку, щепотку сахара, сушеный базилик и лавровый лист. Доведите соус до кипения, убавьте огонь до самого минимума (чтобы едва булькало) и оставьте тушиться на 1-1,5 ч.", 
+                "Периодически помешивайте, чтобы соус не пригорел. Если жидкость выкипит слишком сильно, а соус еще не готов, можно подлить немного кипятка.", 
+                "За 10 минут до готовности посолите и поперчите по вкусу и выньте лавровый лист.", 
+
+                ],
+                note: "Отличная основа для <a href='main_dish_lasagna.html' class='elegant-link keep-link'>лазаньи</a>, пастицио или пасты."
+             },
+            en: {
+                title: "Sauce Bolognese",
+                meta:  {
+                    time: "110 minutes",
+                    servings: "1.1 - 1.3 kg"
+                  },
+                ingredients: [
+                "800 g ground meat", 
+                "500 g passata or canned tomatoes in their own juice", 
+                "200 ml dry red wine", 
+                "1 medium onion", 
+                "1 medium carrot", 
+                "1 tsp dried basil", 
+                "1 bay leaf", 
+                "Salt, black pepper, sugar", 
+
+                ],
+                instructions: [
+                "Finely chop the onion. Grate the carrot on a fine grater or chop it very finely with a knife. The smaller the pieces, the more they will dissolve into the sauce, making it thicker and smoother.", 
+                "In a deep frying pan, sauté pan, or heavy-bottomed pot, heat a little vegetable or olive oil. Add the onion and carrot and cook over medium heat for 5–7 minutes until the onion becomes soft and translucent.", 
+                "Add the ground meat to the vegetables. Break it up with a spatula so there are no large lumps. Cook, stirring, until the meat is no longer red and begins to brown slightly.", 
+                "Increase the heat to high and pour in the red wine. Stir and allow the alcohol to evaporate for 2–3 minutes.", 
+                "Add the passata or tomatoes in their own juice, pinch of sugar, the dried basil, and the bay leaf. Bring the sauce to a boil, then reduce the heat to the lowest setting (so it barely simmers) and let it cook for 1–1.5 hours.", 
+                "Stir occasionally to prevent the sauce from sticking. If too much liquid evaporates before the sauce is ready, add a little boiling water.", 
+                "About 10 minutes before the sauce is done, season with salt and black pepper to taste and remove the bay leaf.", 
+
+                ],
+                note: "An excellent base for <a href='main_dish_lasagna.html' class='elegant-link keep-link'>lasagna</a>, pastitsio, or pasta."
              }
         },
 
