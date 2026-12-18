@@ -314,6 +314,10 @@ document.addEventListener('DOMContentLoaded', function() {
             recipeKey = 'sauce_vinaigrette_dressing';
         } else if (path.includes('sauce_yogurt_dressing')) {
             recipeKey = 'sauce_yogurt_dressing';
+        } else if (path.includes('side_dish_buckwheat')) {
+            recipeKey = 'side_dish_buckwheat';
+        } else if (path.includes('side_dish_puree')) {
+            recipeKey = 'side_dish_puree';
         }
             
         

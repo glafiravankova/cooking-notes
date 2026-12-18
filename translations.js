@@ -186,9 +186,13 @@ const translations = {
             en: "Stuffed Pepper"
         },
         // Гарниры
-        "Название гарнира": {
-            ru: "Название гарнира",
-            en: "Side dish name"
+        "Гречка": {  
+            ru: "Гречка",
+            en: "Buckwheat"
+        },
+        "Картофельное пюре": {  
+            ru: "Картофельное пюре",
+            en: "Potato puree"
         },
         // Десерты
         "Банановый хлеб": {  
@@ -2480,6 +2484,107 @@ const translations = {
 
                 ],
                 note: ""
+             }
+        },
+        "side_dish_buckwheat":  {
+            ru: {
+                title: "Гречка",
+                meta:  {
+                    time: "40 мин",
+                    servings: "2 порции"
+                  },
+                ingredients: [
+                "120 г гречневой крупы", 
+"240 мл воды", 
+"10 г сливочного масла (по желанию)", 
+
+                ],
+                instructions: [
+                "Промойте гречку под холодной водой.", 
+"Переложите крупу в кастрюлю, добавьте воду.", 
+"Доведите до кипения, затем уменьшите огонь до минимума и накройте крышкой.", 
+"Варите около 15 минут, пока вода полностью не впитается.", 
+"Снимите кастрюлю с огня и оставьте гречку под крышкой ещё на 5–10 минут.", 
+"Добавьте сливочное масло по желанию, аккуратно перемешайте и подавайте.", 
+
+                ],
+                note: "Гречку также можно приготовить в рисоварке на том же режиме, что и рис, используя пропорцию 1:2."
+             },
+            en: {
+                title: "Buckwheat",
+                meta:  {
+                    time: "40 minutes",
+                    servings: "Serves 2"
+                  },
+                ingredients: [
+                "120 g buckwheat groats", 
+"240 ml water", 
+"10 g butter (optional)", 
+
+                ],
+                instructions: [
+                "Rinse the buckwheat under cold running water.", 
+"Transfer the buckwheat to a saucepan and add the water.", 
+"Bring to a boil, then reduce the heat to low and cover with a lid.", 
+"Simmer for about 15 minutes, until all the water has been absorbed.", 
+"Remove from the heat and let the buckwheat rest, covered, for another 5–10 minutes.", 
+"Add butter if desired, fluff gently, and serve.", 
+
+                ],
+                note: "Buckwheat can also be cooked in a rice cooker using the same setting as rice and a 1:2 buckwheat-to-water ratio."
+             }
+        },
+
+        "side_dish_puree":  {
+            ru: {
+                title: "Картофельное пюре",
+                meta:  {
+                    time: "40 мин",
+                    servings: "2 порции"
+                  },
+                ingredients: [
+                "500 г картофеля", 
+"100 мл молока", 
+"30 г сливочного масла", 
+"Соль - по вкусу", 
+
+                ],
+                instructions: [
+                "Очистите картофель и нарежьте некрупными кусочками.", 
+"Переложите картофель в кастрюлю, залейте холодной водой.", 
+"Доведите до кипения, посолите и варите на среднем огне около 20 минут, до мягкости.", 
+"Слейте воду и верните картофель в кастрюлю. Дайте ему немного подсохнуть на слабом огне в течение 30–60 секунд.", 
+"Подогрейте молоко, добавьте сливочное масло и перемешайте до его растворения.", 
+"Разомните картофель толкушкой, постепенно вливая молоко с маслом, до получения однородного пюре.", 
+"Попробуйте и при необходимости добавьте соль. Подавайте горячим.", 
+
+                ],
+                note: "Для более нежного и воздушного пюре можно взбить его электрическим венчиком. Не используйте блендер, иначе пюре может стать клейким!"
+             },
+            en: {
+                title: "Potato puree",
+                meta:  {
+                    time: "40 minutes",
+                    servings: "Serves 2"
+                  },
+                ingredients: [
+                "500 g potatoes", 
+"100 ml milk", 
+"30 g butter", 
+"Salt, to taste", 
+
+                ],
+                instructions: [
+                "Peel the potatoes and cut them into small chunks.", 
+"Place the potatoes in a saucepan and cover with cold water.", 
+"Bring to a boil, add salt, and cook over medium heat for about 20 minutes, until tender.", 
+"Drain the potatoes and return them to the saucepan. Let them dry out slightly over low heat for 30–60 seconds.", 
+"Warm the milk, add the butter, and stir until melted.", 
+"Mash the potatoes with a potato masher, gradually adding the milk and butter mixture until smooth.", 
+"Taste and add more salt if needed. Serve hot.", 
+
+                ],
+                note: "For an extra light and fluffy mash, you can whip it with an electric whisk. Avoid using a blender, as it can make the mash gluey!"
              }
         },
         "dessert_banana_bread":  {
