@@ -1254,17 +1254,25 @@ const translations = {
                 "250 г вареной свеклы (охлажденной)", 
 "100 г феты", 
 "100 г рукколы (или другого салатного листа по вкусу)", 
-"Бальзамический соус, соль, перец - по вкусу", 
+"1/2 красная луковица", 
+"4 ст.л. уксуса (виноградного или яблочного)4 ч.л. оливкового масла", 
+"3 ч.л. бальзамического соуса", 
+"1 ч.л. меда", 
+"1 ч.л. зернистой горчицы", 
+"1 ч.л. лимоного сока", 
+"1 зубчик чеснока", 
+"Соль, перец - по вкусу", 
 
                 ],
                 instructions: [
-                "Нарежьте кубиками свеклу и фету.", 
-"Рукколу промойте и обсушите. ", 
-"Соедините свеклу, фету и рукколу в салатнике, аккуратно перемешайте.", 
-"Приправьте солью и перцем по вкусу, полейте бальзамическим соусом и подавайте.", 
+                "Нарежьте красный лук полукольцами, переложите в тарелочку, залейте уксусом и водой в равных пропорциях и уберите в холодильник.", 
+"Нарежьте кубиками свеклу и фету. Рукколу промойте и обсушите.", 
+"Для соуса смешайте оливковое масло, бальзамический соус, мед, зернистую горчицу, сок лимона и выдавите чеснок. Перемешайте до образования однородной эмульсии. Добавьте соль и перец по вкусу.", 
+"Соедините лук, свеклу, фету и рукколу в салатнике, аккуратно перемешайте.", 
+"Вмешайте соус и подавайте.", 
 
                 ],
-                note: ""
+                note: "Если лень заморачиваться, можно просто порезать фету, свеклу, добавить зелень, бальзамический соус и приправить солью и перцем."
              },
             en: {
                 title: "Beetroot and Feta Salad",
@@ -1273,20 +1281,29 @@ const translations = {
                     servings: "Serves 3-4"
                   },
                 ingredients: [
-                "250 g cooked beetroot (chilled)", 
+                "250 g cooked beetroot, cooled", 
 "100 g feta cheese", 
-"100 g arugula (or other salad leaves, to taste)", 
-"Balsamic dressing, salt and pepper, to taste", 
+"100 g arugula (or other salad greens of your choice)", 
+"1/2 red onion", 
+"4 tbsp vinegar (red wine or apple cider)", 
+"4 tsp olive oil", 
+"3 tsp balsamic glaze", 
+"1 tsp honey", 
+"1 tsp wholegrain mustard", 
+"1 tsp lemon juice", 
+"1 garlic clove", 
+"Salt and black pepper, to taste", 
 
                 ],
                 instructions: [
-                "Dice the beetroot and the feta cheese.", 
-"Wash and dry the arugula.", 
-"Combine the beetroot, feta and arugula in a salad bowl and mix.", 
-"Season with salt and pepper to taste, drizzle with balsamic dressing and serve.", 
+                "Thinly slice the red onion into half-moons. Place in a small bowl, cover with equal parts vinegar and water, and refrigerate.", 
+"Dice the beetroot and feta. Rinse and pat the arugula dry.", 
+"To make the dressing, combine the olive oil, balsamic glaze, honey, wholegrain mustard, lemon juice, and crushed garlic. Whisk until smooth and emulsified. Season with salt and black pepper to taste.", 
+"Combine the onion, beetroot, feta, and arugula in a salad bowl. Toss gently.", 
+"Pour over the dressing, toss lightly, and serve.", 
 
                 ],
-                note: ""
+                note: "If you want to keep things simple, just chop the feta and beetroot, add the greens, drizzle with balsamic glaze, and season with salt and pepper."
              }
         },
         "snaks_garlic_croutons":  {
